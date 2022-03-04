@@ -1,4 +1,3 @@
-# Community Rules 📜
 To keep the iKeen community a welcoming and awesome place for people to talk about stuff without being harassed or insulted, we have a set of community rules. The list is meant to be small because we don't want to unnecessarily clamp down on discussion.
 
 ### 1. Be nice (this means no hate speech, racism, etc!)
